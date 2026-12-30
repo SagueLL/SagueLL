@@ -6,12 +6,13 @@ Add the actual images to assets/ and uncomment the corresponding image tags.
 Add your verified LinkedIn and InjexCore links when available.
 -->
 
-<!-- Optional portrait beside the introduction: -->
-<img src="assets/lluis-profile.jpg" alt="Lluís Sagué" width="150" align="right" />
-
 # Hi, I'm Lluís Sagué
 
 **Software & Data Developer · Building InjexCore · Interested in Data Engineering and Industrial AI**
+
+<!-- Optional portrait beside the introduction: -->
+<img src="assets/lluis-profile.jpg" alt="Lluís Sagué" width="150" align="right" />
+
 
 I'm a Cross-Platform Application Development student at UOC, based in the Barcelona–Girona area. I build applications and data workflows, with a particular interest in Python, backend development, and industrial technology.
 
