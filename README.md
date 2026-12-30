@@ -13,7 +13,6 @@ Add your verified LinkedIn and InjexCore links when available.
 <!-- Optional portrait beside the introduction: -->
 <img src="assets/lluis-profile.jpg" alt="Lluís Sagué" width="150" align="right" />
 
-
 I'm a Cross-Platform Application Development student at UOC, based in the Barcelona–Girona area. I build applications and data workflows, with a particular interest in Python, backend development, and industrial technology.
 
 My main personal project is **InjexCore**, where I bring together data processing, time series analysis, APIs, and dashboards to help make industrial data easier to investigate.
