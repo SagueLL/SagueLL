@@ -40,8 +40,9 @@ The project has an initial analytical foundation and dashboard built using indus
 
 **Stack:** Python · pandas · scikit-learn · FastAPI · Pydantic · Next.js · TypeScript · pytest
 
-<!-- Add a real dashboard screenshot: -->
+<!-- Add a real dashboard screenshot:
 <img src="assets/injexcore-dashboard.png" alt="InjexCore dashboard" width="900" />
+-->
 
 ## Selected public projects
 
@@ -57,8 +58,9 @@ It also exports network measurements to XML and transforms them into a readable 
 
 **Stack:** Python · dnspython · Windows networking commands · XML · XSLT · HTML/CSS · JavaScript
 
-<!-- Optional report screenshot: -->
+<!-- Optional report screenshot:
 <img src="assets/speedtestdns-report.png" alt="HTML network report generated from SpeedTestDNS XML measurements" width="900" />
+ -->
 
 ### [ObjectWorks](https://github.com/SagueLL/ObjectWorks)
 
@@ -72,8 +74,9 @@ Working on this project strengthened my understanding of MVC, relational data mo
 
 **Stack:** Java · JavaFX · MySQL · JDBC · JPA/Hibernate · Maven · JUnit
 
-<!-- Add a screenshot of your reservation interface: -->
+<!-- Add a screenshot of your reservation interface: 
 <img src="assets/objectworks-reservations.png" alt="ObjectWorks JavaFX reservation management interface" width="900" />
+-->
 
 ## Technologies I work with
 
