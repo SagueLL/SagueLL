@@ -41,7 +41,7 @@ The project has an initial analytical foundation and dashboard built using indus
 **Stack:** Python · pandas · scikit-learn · FastAPI · Pydantic · Next.js · TypeScript · pytest
 
 <!-- Add a real dashboard screenshot, pendiente: -->
-<img src="assets/injexCore-logo.png" alt="InjexCore logo" width="700" align="center" />
+<img src="assets/injexCore-logo.png" alt="InjexCore logo" width="700" align="mid" />
 
 ## Selected public projects
 
@@ -95,7 +95,7 @@ American football has taken me across Spain, Switzerland, and Germany, into team
 That experience taught me to adapt quickly, communicate clearly, and keep contributing when the pressure is high. I bring the same approach to learning and building software.
 
 <!-- Optional real football photograph: -->
-<img src="assets/lluis-football.jpg" alt="Lluís playing American football" width="700" align="center" />
+<img src="assets/lluis-football.jpg" alt="Lluís playing American football" width="700" align="middle" />
 
 ## Let's connect
 
