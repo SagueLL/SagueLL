@@ -6,9 +6,8 @@ Add the actual images to assets/ and uncomment the corresponding image tags.
 Add your verified LinkedIn and InjexCore links when available.
 -->
 
-<!-- Optional portrait beside the introduction:
+<!-- Optional portrait beside the introduction: -->
 <img src="assets/lluis-profile.jpg" alt="Lluís Sagué" width="150" align="right" />
--->
 
 # Hi, I'm Lluís Sagué
 
@@ -41,9 +40,8 @@ The project has an initial analytical foundation and dashboard built using indus
 
 **Stack:** Python · pandas · scikit-learn · FastAPI · Pydantic · Next.js · TypeScript · pytest
 
-<!-- Add a real dashboard screenshot:
-<img src="assets/injexcore-dashboard.png" alt="InjexCore dashboard showing industrial time series and analytical findings" width="900" />
--->
+<!-- Add a real dashboard screenshot: -->
+<img src="assets/injexcore-dashboard.png" alt="InjexCore dashboard" width="900" />
 
 ## Selected public projects
 
@@ -59,9 +57,8 @@ It also exports network measurements to XML and transforms them into a readable 
 
 **Stack:** Python · dnspython · Windows networking commands · XML · XSLT · HTML/CSS · JavaScript
 
-<!-- Optional report screenshot:
+<!-- Optional report screenshot: -->
 <img src="assets/speedtestdns-report.png" alt="HTML network report generated from SpeedTestDNS XML measurements" width="900" />
--->
 
 ### [ObjectWorks](https://github.com/SagueLL/ObjectWorks)
 
@@ -75,9 +72,8 @@ Working on this project strengthened my understanding of MVC, relational data mo
 
 **Stack:** Java · JavaFX · MySQL · JDBC · JPA/Hibernate · Maven · JUnit
 
-<!-- Add a screenshot of your reservation interface:
+<!-- Add a screenshot of your reservation interface: -->
 <img src="assets/objectworks-reservations.png" alt="ObjectWorks JavaFX reservation management interface" width="900" />
--->
 
 ## Technologies I work with
 
@@ -96,9 +92,8 @@ American football has taken me across Spain, Switzerland, and Germany, into team
 
 That experience taught me to adapt quickly, communicate clearly, and keep contributing when the pressure is high. I bring the same approach to learning and building software.
 
-<!-- Optional real football photograph:
+<!-- Optional real football photograph: -->
 <img src="assets/lluis-football.jpg" alt="Lluís playing American football" width="700" />
--->
 
 ## Let's connect
 
