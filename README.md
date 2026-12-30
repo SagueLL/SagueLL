@@ -41,7 +41,7 @@ The project has an initial analytical foundation and dashboard built using indus
 **Stack:** Python · pandas · scikit-learn · FastAPI · Pydantic · Next.js · TypeScript · pytest
 
 <!-- Add a real dashboard screenshot, pendiente: -->
-<img src="assets/injexCore-logo.png" alt="InjexCore logo" width="700" />
+<img src="assets/injexCore-logo.png" alt="InjexCore logo" width="900" />
 
 ## Selected public projects
 
